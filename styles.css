@@ -1,0 +1,276 @@
+
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at 10% 15%, rgba(95, 225, 220, 0.35), transparent 35%),
+        radial-gradient(circle at 90% 85%, rgba(77, 190, 220, 0.25), transparent 35%),
+        linear-gradient(135deg, #e4fafa, #d9f3f5, #edfaff);
+    color: #1e293b;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Main application panel */
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 45px;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(35, 120, 140, 0.12);
+}
+
+/* Header */
+.app-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.app-header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+    color: #172b3a;
+}
+
+.app-header p {
+    color: #647b89;
+    font-size: 18px;
+}
+
+/* Statistics */
+.task-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 45px;
+}
+
+.summary-card {
+    background: linear-gradient(145deg, #f6ffff, #edfafa);
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #e0f3f3;
+}
+
+.summary-card h3 {
+    font-size: 34px;
+    color: #168da5;
+    margin-bottom: 8px;
+}
+
+.summary-card p {
+    font-size: 16px;
+    color: #647b89;
+}
+
+/* Task input */
+.task-form {
+    margin-bottom: 45px;
+}
+
+.task-form form {
+    display: flex;
+    gap: 15px;
+}
+
+.task-form input {
+    flex: 1;
+    padding: 17px 20px;
+    border: 1px solid #c9e4e7;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    background: #fcffff;
+}
+
+.task-form input:focus {
+    border-color: #22a6b9;
+    box-shadow: 0 0 0 3px rgba(34, 166, 185, 0.12);
+}
+
+/* General buttons */
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 9px;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+/* Add task button */
+.task-form button {
+    background: #159bb0;
+    color: white;
+    padding: 16px 26px;
+    font-weight: 600;
+}
+
+.task-form button:hover {
+    background: #117f93;
+    transform: translateY(-1px);
+}
+
+/* Task controls */
+.task-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.task-controls h2 {
+    font-size: 24px;
+    color: #1e3442;
+}
+
+/* Filters */
+.filter-buttons {
+    display: flex;
+    gap: 9px;
+}
+
+.filter-btn {
+    background: #e8f3f5;
+    color: #385563;
+    padding: 11px 17px;
+}
+
+.filter-btn:hover {
+    background: #d4ebee;
+}
+
+.filter-btn.active {
+    background: #159bb0;
+    color: white;
+}
+
+/* Task list */
+#taskList {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 19px;
+    margin-bottom: 12px;
+    border: 1px solid #e3f0f1;
+    background: #fbffff;
+    border-radius: 11px;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.task-content span {
+    overflow-wrap: anywhere;
+    font-size: 15px;
+}
+
+.task-item.completed .task-content span {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+/* Task action buttons */
+.task-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.task-actions button {
+    padding: 9px 13px;
+    color: white;
+}
+
+.complete-btn {
+    background: #159b79;
+}
+
+.edit-btn {
+    background: #d99032;
+}
+
+.delete-btn {
+    background: #dc6262;
+}
+
+/* Empty task message */
+#emptyMessage {
+    text-align: center;
+    color: #91a8b2;
+    padding: 45px 20px;
+    font-size: 17px;
+}
+
+/* Responsive layout */
+@media (max-width: 650px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .app-container {
+        padding: 25px 18px;
+        border-radius: 16px;
+    }
+
+    .app-header h1 {
+        font-size: 29px;
+    }
+
+    .task-summary {
+        gap: 9px;
+    }
+
+    .summary-card {
+        padding: 18px 7px;
+    }
+
+    .summary-card h3 {
+        font-size: 25px;
+    }
+
+    .summary-card p {
+        font-size: 12px;
+    }
+
+    .task-form form {
+        flex-direction: column;
+    }
+
+    .task-form button {
+        width: 100%;
+    }
+
+    .task-controls {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .filter-buttons {
+        flex-wrap: wrap;
+    }
+
+    .task-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

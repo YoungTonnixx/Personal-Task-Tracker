@@ -1,0 +1,31 @@
+
+# Personal Task Tracker
+
+A simple task management application built using HTML, CSS, and JavaScript.
+
+## Features
+
+- Add new tasks.
+- Edit existing tasks.
+- Delete tasks.
+- Mark tasks as completed.
+- Filter tasks by status.
+- View task statistics.
+- Save tasks using browser Local Storage.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Browser Local Storage
+
+## How to Run
+
+1. Clone or download the project.
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser.
+
+## Project Purpose
+
+This project is being developed as a practical learning environment for understanding Git, version control, commits, branches, merging, and GitHub collaboration.
