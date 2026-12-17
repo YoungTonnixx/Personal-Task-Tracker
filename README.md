@@ -37,8 +37,3 @@ has been completed.
 
 Git version control has been initialized,
 and the project has been published to GitHub.
-
-## Git Learning Exercise
-
-This section is being added to demonstrate
-how Git commits and reverts work.
