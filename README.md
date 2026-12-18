@@ -49,3 +49,6 @@ This section will be removed using Git Hard Reset.
 ## Upcoming Feature
 
 Dark Mode is currently under development.
+## Task Statistics
+
+The application will provide an overview of completed and pending tasks.
