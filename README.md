@@ -52,3 +52,7 @@ Dark Mode is currently under development.
 ## Task Statistics
 
 The application will provide an overview of completed and pending tasks.
+
+## Task Priority
+
+The application will support low, medium, and high priority tasks.
