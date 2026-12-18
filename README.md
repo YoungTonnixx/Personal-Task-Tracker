@@ -45,3 +45,7 @@ the soft, mixed, and hard reset operations.
 ## Hard Reset Practice
 
 This section will be removed using Git Hard Reset.
+
+## Upcoming Feature
+
+Dark Mode is currently under development.
