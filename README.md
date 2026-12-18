@@ -37,3 +37,11 @@ has been completed.
 
 Git version control has been initialized,
 and the project has been published to GitHub.
+
+## Git Reset Experiment
+
+This change is being used to understand
+the soft, mixed, and hard reset operations.
+## Hard Reset Practice
+
+This section will be removed using Git Hard Reset.
