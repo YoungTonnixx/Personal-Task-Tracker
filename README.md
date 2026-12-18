@@ -49,3 +49,6 @@ This section will be removed using Git Hard Reset.
 ## Upcoming Feature
 
 Dark Mode is currently under development.
+## Task Priority
+
+The application will support low, medium, and high priority tasks.
